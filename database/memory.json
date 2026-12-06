@@ -1,35 +1,5 @@
 [
     {
-        "time": "2026-11-26T04:03:30.643807Z",
-        "platform": "X/Twitter Div.",
-        "target_product": "Sepatu Sneakers Pria Diskon",
-        "intent_score": 94
-    },
-    {
-        "time": "2026-11-26T04:03:32.146373Z",
-        "platform": "TikTok Sentiment",
-        "target_product": "Sepatu Sneakers Pria Diskon",
-        "intent_score": 86
-    },
-    {
-        "time": "2026-11-26T04:03:33.649177Z",
-        "platform": "Meta (FB Groups)",
-        "target_product": "Kemeja Flanel Lengan Panjang",
-        "intent_score": 99
-    },
-    {
-        "time": "2026-11-26T04:03:35.151447Z",
-        "platform": "Instagram Reels",
-        "target_product": "Kemeja Flanel Lengan Panjang",
-        "intent_score": 87
-    },
-    {
-        "time": "2026-11-26T04:03:36.654223Z",
-        "platform": "Pinterest Boards",
-        "target_product": "Kemeja Flanel Lengan Panjang",
-        "intent_score": 99
-    },
-    {
         "time": "2026-11-26T19:28:45.351138Z",
         "platform": "X/Twitter Div.",
         "target_product": "Kemeja Flanel Lengan Panjang",
@@ -597,6 +567,36 @@
         "time": "2026-12-05T21:49:45.457109Z",
         "platform": "Pinterest Boards",
         "target_product": "Sepatu Sneakers Pria Diskon",
+        "intent_score": 84
+    },
+    {
+        "time": "2026-12-06T03:07:33.055716Z",
+        "platform": "X/Twitter Div.",
+        "target_product": "Kemeja Flanel Lengan Panjang",
+        "intent_score": 94
+    },
+    {
+        "time": "2026-12-06T03:07:34.557888Z",
+        "platform": "TikTok Sentiment",
+        "target_product": "Kemeja Flanel Lengan Panjang",
+        "intent_score": 80
+    },
+    {
+        "time": "2026-12-06T03:07:36.060512Z",
+        "platform": "Meta (FB Groups)",
+        "target_product": "Sepatu Sneakers Pria Diskon",
+        "intent_score": 86
+    },
+    {
+        "time": "2026-12-06T03:07:37.562936Z",
+        "platform": "Instagram Reels",
+        "target_product": "Kemeja Flanel Lengan Panjang",
+        "intent_score": 82
+    },
+    {
+        "time": "2026-12-06T03:07:39.065455Z",
+        "platform": "Pinterest Boards",
+        "target_product": "Kemeja Flanel Lengan Panjang",
         "intent_score": 84
     }
 ]
